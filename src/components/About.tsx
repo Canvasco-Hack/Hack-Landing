@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
+import { Building2, FlaskConical, GraduationCap, Library, MapPin } from "lucide-react";
 
 const About = () => {
   const mapElement = useRef(null);
@@ -6,10 +7,10 @@ const About = () => {
   const [activeFeature, setActiveFeature] = useState<number | null>(null);
 
   const features = [
-    { icon: "🏫", title: "14-Acre Campus", desc: "Sprawling green campus" },
-    { icon: "🔬", title: "Advanced Labs", desc: "State-of-the-art facilities" },
-    { icon: "👨‍🏫", title: "Expert Faculty", desc: "Industry professionals" },
-    { icon: "📚", title: "Rich Library", desc: "Vast knowledge resources" }
+    { icon: Building2, title: "14-Acre Campus", desc: "Sprawling green campus" },
+    { icon: FlaskConical, title: "Advanced Labs", desc: "State-of-the-art facilities" },
+    { icon: GraduationCap, title: "Expert Faculty", desc: "Industry professionals" },
+    { icon: Library, title: "Rich Library", desc: "Vast knowledge resources" }
   ];
 
   useEffect(() => {
@@ -406,18 +407,21 @@ const About = () => {
             </p>
 
             <div className="features-grid">
-              {features.map((feature, index) => (
-                <div
-                  key={index}
-                  className={`feature-card ${activeFeature === index ? 'active' : ''}`}
-                  onMouseEnter={() => setActiveFeature(index)}
-                  onMouseLeave={() => setActiveFeature(null)}
-                >
-                  <span className="feature-icon">{feature.icon}</span>
-                  <div className="feature-title">{feature.title}</div>
-                  <div className="feature-desc">{feature.desc}</div>
-                </div>
-              ))}
+              {features.map((feature, index) => {
+                const Icon = feature.icon;
+                return (
+                  <div
+                    key={index}
+                    className={`feature-card ${activeFeature === index ? 'active' : ''}`}
+                    onMouseEnter={() => setActiveFeature(index)}
+                    onMouseLeave={() => setActiveFeature(null)}
+                  >
+                    <span className="feature-icon"><Icon size={28} /></span>
+                    <div className="feature-title">{feature.title}</div>
+                    <div className="feature-desc">{feature.desc}</div>
+                  </div>
+                );
+              })}
             </div>
           </div>
 
@@ -458,7 +462,7 @@ const About = () => {
                   className="map-link"
                 >
                   <button className="open-maps-btn">
-                    <span className="btn-icon">📍</span>
+                    <MapPin className="btn-icon" size={18} />
                     <span>Open in Maps</span>
                   </button>
                 </a>

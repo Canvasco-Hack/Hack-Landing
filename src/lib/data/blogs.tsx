@@ -1,5 +1,6 @@
 import Link from "next/link";
 import React from "react";
+import { Code2, Bot, Building2, Palette, Check, FileText, HelpCircle, type LucideIcon } from "lucide-react";
 
 export interface BlogType {
     id: number;
@@ -46,7 +47,7 @@ export const blogs: BlogType[] = [
 
                 <section className="bg-white/5 p-8 rounded-3xl border border-white/10">
                     <h2 className="text-3xl font-bold text-white mb-6 flex items-center gap-3">
-                        <span className="text-orange-500 text-4xl">?</span> What Exactly Is a Hackathon?
+                        <HelpCircle className="text-orange-500 shrink-0" size={32} /> What Exactly Is a Hackathon?
                     </h2>
                     <p>
                         A hackathon is an intensive innovation event in which students collaborate to develop technological solutions to real-world problems within a limited time frame, typically 24 to 48 hours.
@@ -55,17 +56,20 @@ export const blogs: BlogType[] = [
                         Participants work in teams with complementary abilities. A typical team might include:
                     </p>
                     <ul className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-6 list-none p-0">
-                        {[
-                            { icon: "💻", text: "a programmer or backend developer" },
-                            { icon: "🤖", text: "someone comfortable with data science or AI tools" },
-                            { icon: "🏗️", text: "a student focusing on system architecture" },
-                            { icon: "🎨", text: "a teammate responsible for interface design" }
-                        ].map((item, idx) => (
-                            <li key={idx} className="bg-black/40 p-4 rounded-xl border border-white/5 flex items-center gap-3 text-sm">
-                                <span className="text-2xl">{item.icon}</span>
-                                <span>{item.text}</span>
-                            </li>
-                        ))}
+                        {([
+                            { icon: Code2, text: "a programmer or backend developer" },
+                            { icon: Bot, text: "someone comfortable with data science or AI tools" },
+                            { icon: Building2, text: "a student focusing on system architecture" },
+                            { icon: Palette, text: "a teammate responsible for interface design" }
+                        ] as { icon: LucideIcon; text: string }[]).map((item, idx) => {
+                            const Icon = item.icon;
+                            return (
+                                <li key={idx} className="bg-black/40 p-4 rounded-xl border border-white/5 flex items-center gap-3 text-sm">
+                                    <Icon className="text-orange-500 shrink-0" size={24} />
+                                    <span>{item.text}</span>
+                                </li>
+                            );
+                        })}
                     </ul>
                 </section>
 
@@ -80,10 +84,10 @@ export const blogs: BlogType[] = [
                     <div className="bg-orange-500/10 border border-orange-500/20 p-6 rounded-2xl my-8">
                         <h4 className="text-orange-400 font-bold mb-3 uppercase tracking-wider text-sm">Qualities Universities Value Deeply:</h4>
                         <ul className="space-y-3 list-none p-0 text-sm">
-                            <li className="flex gap-3"><span className="text-orange-500 font-bold">✓</span> Intellectual curiosity beyond coursework</li>
-                            <li className="flex gap-3"><span className="text-orange-500 font-bold">✓</span> Willingness to take initiative</li>
-                            <li className="flex gap-3"><span className="text-orange-500 font-bold">✓</span> The ability to collaborate with peers</li>
-                            <li className="flex gap-3"><span className="text-orange-500 font-bold">✓</span> Practical engagement with technology</li>
+                            <li className="flex gap-3"><Check className="text-orange-500 shrink-0" size={18} /> Intellectual curiosity beyond coursework</li>
+                            <li className="flex gap-3"><Check className="text-orange-500 shrink-0" size={18} /> Willingness to take initiative</li>
+                            <li className="flex gap-3"><Check className="text-orange-500 shrink-0" size={18} /> The ability to collaborate with peers</li>
+                            <li className="flex gap-3"><Check className="text-orange-500 shrink-0" size={18} /> Practical engagement with technology</li>
                         </ul>
                     </div>
                 </section>
@@ -164,7 +168,7 @@ export const blogs: BlogType[] = [
 
                 <section className="bg-white/5 p-8 rounded-3xl border border-white/10">
                     <h2 className="text-3xl font-bold text-white mb-6 flex items-center gap-3">
-                        <span className="text-orange-500 text-4xl">📄</span> OSEN Presentation
+                        <FileText className="text-orange-500 shrink-0" size={32} /> OSEN Presentation
                     </h2>
                     <p className="mb-6">
                         To learn more about OSEN, their initiatives, and their role in the tech ecosystem, we invite you to view their official presentation document provided for our hackathon participants.

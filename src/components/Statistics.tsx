@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { Trophy, Lightbulb, Target, Star, type LucideIcon } from "lucide-react";
 import SectionHeader from "./SectionHeader";
 
 type YearKey = "1.0" | "2.0" | "3.0";
@@ -10,7 +11,7 @@ interface Category {
 }
 
 interface Achievement {
-  icon: string;
+  icon: LucideIcon;
   label: string;
   value: string;
 }
@@ -51,10 +52,10 @@ const Statistics = () => {
         { name: "Other", value: 10 },
       ],
       achievements: [
-        { icon: "🏆", label: "Winning Teams", value: "3 Teams" },
-        { icon: "💡", label: "Ideas Pitched", value: "50+" },
-        { icon: "🎯", label: "Completion Rate", value: "92%" },
-        { icon: "⭐", label: "Satisfaction", value: "4.8 / 5" },
+        { icon: Trophy, label: "Winning Teams", value: "3 Teams" },
+        { icon: Lightbulb, label: "Ideas Pitched", value: "50+" },
+        { icon: Target, label: "Completion Rate", value: "92%" },
+        { icon: Star, label: "Satisfaction", value: "4.8 / 5" },
       ],
       impact: [
         { value: "18+", label: "Mentors" },
@@ -75,10 +76,10 @@ const Statistics = () => {
         { name: "Other", value: 10 },
       ],
       achievements: [
-        { icon: "🏆", label: "Winning Teams", value: "3 Teams" },
-        { icon: "", label: "Ideas Pitched", value: "50+" },
-        { icon: "🎯", label: "Completion Rate", value: "95%" },
-        { icon: "⭐", label: "Satisfaction", value: "4.9 / 5" },
+        { icon: Trophy, label: "Winning Teams", value: "3 Teams" },
+        { icon: Lightbulb, label: "Ideas Pitched", value: "50+" },
+        { icon: Target, label: "Completion Rate", value: "95%" },
+        { icon: Star, label: "Satisfaction", value: "4.9 / 5" },
       ],
       impact: [
         { value: "5+", label: "Mentors, Judges and Guest" },
@@ -99,10 +100,10 @@ const Statistics = () => {
         { name: "Other", value: 10 },
       ],
       achievements: [
-        { icon: "🏆", label: "Winning Teams", value: "3 Teams" },
-        { icon: "💡", label: "Ideas Pitched", value: "60+" },
-        { icon: "🎯", label: "Completion Rate", value: "97%" },
-        { icon: "⭐", label: "Satisfaction", value: "5.0 / 5" },
+        { icon: Trophy, label: "Winning Teams", value: "3 Teams" },
+        { icon: Lightbulb, label: "Ideas Pitched", value: "60+" },
+        { icon: Target, label: "Completion Rate", value: "97%" },
+        { icon: Star, label: "Satisfaction", value: "5.0 / 5" },
       ],
       impact: [
         { value: "7+", label: "Mentors, Judges and Guest" },
@@ -191,10 +192,22 @@ const Statistics = () => {
         .row-item {
           display:flex;
           justify-content:space-between;
+          align-items:center;
           background:rgba(255,255,255,0.06);
           padding:.8rem 1rem;
           border-radius:10px;
           margin-bottom:.8rem;
+        }
+
+        .row-label {
+          display:flex;
+          align-items:center;
+          gap:.5rem;
+        }
+
+        .row-icon {
+          color:#FCB216;
+          flex-shrink:0;
         }
 
         .impact-grid {
@@ -278,12 +291,17 @@ const Statistics = () => {
           <div className="card span-4">
             <h3 className="card-title">Key Achievements</h3>
             {/* Fixed: Changed (a: any) to (a: Achievement) */}
-            {current.achievements.map((a: Achievement, i: number) => (
-              <div key={i} className="row-item">
-                <span>{a.icon} {a.label}</span>
-                <strong>{a.value}</strong>
-              </div>
-            ))}
+            {current.achievements.map((a: Achievement, i: number) => {
+              const Icon = a.icon;
+              return (
+                <div key={i} className="row-item">
+                  <span className="row-label">
+                    <Icon size={16} className="row-icon" /> {a.label}
+                  </span>
+                  <strong>{a.value}</strong>
+                </div>
+              );
+            })}
           </div>
 
           <div className="card span-4">

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import SectionHeader from "@/components/SectionHeader";
 import Link from "next/link";
+import { ArrowRight, PenLine } from "lucide-react";
 import { blogs } from "@/lib/data/blogs";
 import { buildMeta } from "@/lib/seo";
 
@@ -66,7 +67,7 @@ export default function Blogs() {
                                     {blog.excerpt}
                                 </p>
                                 <div className="flex items-center text-orange-500 font-bold gap-2 group-hover:gap-4 transition-all">
-                                    READ ARTICLE <span className="text-2xl">→</span>
+                                    READ ARTICLE <ArrowRight size={20} />
                                 </div>
                             </div>
                         </Link>
@@ -75,7 +76,7 @@ export default function Blogs() {
                     {/* COMING SOON CARD */}
                     <div className="border-2 border-dashed border-white/10 rounded-[2.5rem] flex flex-col items-center justify-center p-12 text-center text-gray-600 bg-white/[0.02]">
                         <div className="w-20 h-20 rounded-full bg-white/5 flex items-center justify-center mb-6 animate-pulse">
-                            <span className="text-4xl text-gray-500">✍️</span>
+                            <PenLine className="text-gray-500" size={36} />
                         </div>
                         <h4 className="text-xl font-bold text-white/40 italic">More articles in the works...</h4>
                         <p className="text-sm mt-2 max-w-[200px]">Our mentors are crafting more guides for your global journey.</p>

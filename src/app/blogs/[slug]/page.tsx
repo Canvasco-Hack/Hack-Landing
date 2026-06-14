@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { ArrowLeft } from "lucide-react";
 import { notFound } from "next/navigation";
 import { blogs } from "@/lib/data/blogs";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -57,7 +58,7 @@ export default async function BlogPost(props: { params: Promise<{ slug: string }
                     href="/blogs"
                     className="mb-10 text-orange-400 hover:text-orange-500 inline-flex items-center gap-2 group"
                 >
-                    <span className="group-hover:-translate-x-1 transition-transform">←</span> Back to Knowledge Hub
+                    <ArrowLeft size={18} className="group-hover:-translate-x-1 transition-transform" /> Back to Knowledge Hub
                 </Link>
 
                 <div className="mb-12">

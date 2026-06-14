@@ -4,6 +4,19 @@ import React, { useState, useEffect } from "react";
 import Image from "next/image";
 import AOS from "aos";
 import "aos/dist/aos.css";
+import {
+  Users,
+  Lightbulb,
+  Clock,
+  GraduationCap,
+  Target,
+  Handshake,
+  Megaphone,
+  Rocket,
+  Sparkles,
+  BarChart3,
+  type LucideIcon,
+} from "lucide-react";
 import SectionHeader from "@/components/SectionHeader"; // Import SectionHeader
 
 interface SponsorItem {
@@ -53,20 +66,20 @@ const SponsorUs: React.FC = () => {
     { id: 14, image: "/images/Sponsors/solanaWhite.png", link: "https://solana.com/" },
   ];
 
-  const stats = [
-    { number: "500+", label: "Participants", icon: "👥" },
-    { number: "85+", label: "Projects", icon: "💡" },
-    { number: "36", label: "Hours", icon: "⏱️" },
-    { number: "35+", label: "Colleges", icon: "🎓" }
+  const stats: { number: string; label: string; icon: LucideIcon }[] = [
+    { number: "500+", label: "Participants", icon: Users },
+    { number: "85+", label: "Projects", icon: Lightbulb },
+    { number: "36", label: "Hours", icon: Clock },
+    { number: "35+", label: "Colleges", icon: GraduationCap }
   ];
 
-  const benefits = [
-    { id: 1, icon: "🎯", title: "Brand Visibility", desc: "Get your brand in front of 500+ innovators.", color: "#FCB216" },
-    { id: 2, icon: "🤝", title: "Talent Pipeline", desc: "Connect with top engineering talent.", color: "#E85D24" },
-    { id: 3, icon: "📢", title: "Marketing Reach", desc: "Wide exposure across campuses & socials.", color: "#D91B57" },
-    { id: 4, icon: "🚀", title: "Innovation Access", desc: "Early access to breakthrough ideas.", color: "#63205F" },
-    { id: 5, icon: "🌟", title: "Community Impact", desc: "Support the next generation of builders.", color: "#FCB216" },
-    { id: 6, icon: "📊", title: "Thought Leadership", desc: "Position your brand as a tech leader.", color: "#E85D24" }
+  const benefits: { id: number; icon: LucideIcon; title: string; desc: string; color: string }[] = [
+    { id: 1, icon: Target, title: "Brand Visibility", desc: "Get your brand in front of 500+ innovators.", color: "#FCB216" },
+    { id: 2, icon: Handshake, title: "Talent Pipeline", desc: "Connect with top engineering talent.", color: "#E85D24" },
+    { id: 3, icon: Megaphone, title: "Marketing Reach", desc: "Wide exposure across campuses & socials.", color: "#D91B57" },
+    { id: 4, icon: Rocket, title: "Innovation Access", desc: "Early access to breakthrough ideas.", color: "#63205F" },
+    { id: 5, icon: Sparkles, title: "Community Impact", desc: "Support the next generation of builders.", color: "#FCB216" },
+    { id: 6, icon: BarChart3, title: "Thought Leadership", desc: "Position your brand as a tech leader.", color: "#E85D24" }
   ];
 
   useEffect(() => {
@@ -243,10 +256,10 @@ const SponsorUs: React.FC = () => {
         .benefit-desc { color: #B0B0B0; font-size: 0.95rem; line-height: 1.5; }
         
         .stat-icon {
-          font-size: 2rem;
-          display: block;
+          display: flex;
+          justify-content: center;
           margin-bottom: 1rem;
-          transform: scale(1.5);
+          color: #E85D24;
         }
         
         /* --- SPONSOR SECTION HEADER --- */
@@ -419,13 +432,16 @@ const SponsorUs: React.FC = () => {
 
           {/* STATS */}
           <div className="stats-grid">
-            {stats.map((stat, index) => (
-              <div key={index} className="stat-card">
-                <div className="stat-icon">{stat.icon}</div>
-                <span className="stat-number">{stat.number}</span>
-                <span className="stat-label">{stat.label}</span>
-              </div>
-            ))}
+            {stats.map((stat, index) => {
+              const Icon = stat.icon;
+              return (
+                <div key={index} className="stat-card">
+                  <div className="stat-icon"><Icon size={30} /></div>
+                  <span className="stat-number">{stat.number}</span>
+                  <span className="stat-label">{stat.label}</span>
+                </div>
+              );
+            })}
           </div>
 
           {/* BENEFITS */}
@@ -433,19 +449,22 @@ const SponsorUs: React.FC = () => {
             Why <span className="gradient-text">Partner With Us?</span>
           </h2>
           <div className="benefits-grid">
-            {benefits.map((b) => (
-              <div
-                key={b.id}
-                className="benefit-card"
-                style={{ borderColor: hoveredBenefit === b.id ? b.color : undefined }}
-                onMouseEnter={() => setHoveredBenefit(b.id)}
-                onMouseLeave={() => setHoveredBenefit(null)}
-              >
-                <span className="benefit-icon">{b.icon}</span>
-                <h3 className="benefit-title">{b.title}</h3>
-                <p className="benefit-desc">{b.desc}</p>
-              </div>
-            ))}
+            {benefits.map((b) => {
+              const Icon = b.icon;
+              return (
+                <div
+                  key={b.id}
+                  className="benefit-card"
+                  style={{ borderColor: hoveredBenefit === b.id ? b.color : undefined }}
+                  onMouseEnter={() => setHoveredBenefit(b.id)}
+                  onMouseLeave={() => setHoveredBenefit(null)}
+                >
+                  <span className="benefit-icon" style={{ color: b.color }}><Icon size={32} /></span>
+                  <h3 className="benefit-title">{b.title}</h3>
+                  <p className="benefit-desc">{b.desc}</p>
+                </div>
+              );
+            })}
           </div>
 
           {/* OUR SPONSORS */}

@@ -1,4 +1,23 @@
 import React, { useState } from "react";
+import {
+  Ticket,
+  UtensilsCrossed,
+  Utensils,
+  Megaphone,
+  Mic,
+  Building2,
+  Rocket,
+  Code2,
+  Coffee,
+  Music,
+  Upload,
+  Scale,
+  Trophy,
+  PartyPopper,
+  ScrollText,
+  LogOut,
+  type LucideIcon,
+} from "lucide-react";
 import SectionHeader from "./SectionHeader";
 
 type EventType =
@@ -18,7 +37,7 @@ type EventType =
 interface ScheduleEvent {
   time: string;
   event: string;
-  icon: string;
+  icon: LucideIcon;
   type: EventType;
 }
 
@@ -29,33 +48,33 @@ const Schedule = () => {
 
   const scheduleData: Record<DayKey, ScheduleEvent[]> = {
     1: [
-      { time: "11:00 AM", event: "Check In", icon: "🎫", type: "registration" },
-      { time: "12:00 PM - 1:00 PM", event: "Lunch", icon: "🍽️", type: "break" },
-      { time: "1:00 PM - 2:00 PM", event: "Banner Reveal", icon: "📢 ", type: "Banner" },
-      { time: "2:00 PM - 4:00 PM", event: "Orientation & Opening Ceremony", icon: "🎤", type: "ceremony" },
-      { time: "4:00 PM - 5:00 PM", event: "Lab Allotment", icon: "🏢", type: "setup" },
-      { time: "5:00 PM - 8:00 PM", event: "Hackathon Begins", icon: "🚀", type: "start" },
-      { time: "8:00 PM - 9:00 PM", event: "Dinner", icon: "🍴", type: "break" },
-      { time: "9:00 PM Onwards", event: "Coding", icon: "💻", type: "coding" },
+      { time: "11:00 AM", event: "Check In", icon: Ticket, type: "registration" },
+      { time: "12:00 PM - 1:00 PM", event: "Lunch", icon: UtensilsCrossed, type: "break" },
+      { time: "1:00 PM - 2:00 PM", event: "Banner Reveal", icon: Megaphone, type: "Banner" },
+      { time: "2:00 PM - 4:00 PM", event: "Orientation & Opening Ceremony", icon: Mic, type: "ceremony" },
+      { time: "4:00 PM - 5:00 PM", event: "Lab Allotment", icon: Building2, type: "setup" },
+      { time: "5:00 PM - 8:00 PM", event: "Hackathon Begins", icon: Rocket, type: "start" },
+      { time: "8:00 PM - 9:00 PM", event: "Dinner", icon: Utensils, type: "break" },
+      { time: "9:00 PM Onwards", event: "Coding", icon: Code2, type: "coding" },
     ],
     2: [
-      { time: "8:00 AM - 9:00 AM", event: "Breakfast", icon: "☕", type: "break" },
-      { time: "9:00 AM - 1:00 PM", event: "Coding [ In between Judging Round 1 ]", icon: "💻", type: "coding" },
-      { time: "1:00 PM - 2:00 PM", event: "Lunch", icon: "🍽️", type: "break" },
-      { time: "2:00 PM - 6:00 PM", event: "Coding [ In between Judging Round 2 ]", icon: "💻", type: "coding" },
-      { time: "6:00 PM - 8:00 PM", event: "Dinner", icon: "🍴", type: "break" },
-      { time: "8:00 PM - 11:00 PM", event: "Networking & Jamming Session", icon: "🎶", type: "networking" },
-      { time: "11:00 PM - 7:00 AM", event: "Coding", icon: "💻", type: "coding" },
+      { time: "8:00 AM - 9:00 AM", event: "Breakfast", icon: Coffee, type: "break" },
+      { time: "9:00 AM - 1:00 PM", event: "Coding [ In between Judging Round 1 ]", icon: Code2, type: "coding" },
+      { time: "1:00 PM - 2:00 PM", event: "Lunch", icon: UtensilsCrossed, type: "break" },
+      { time: "2:00 PM - 6:00 PM", event: "Coding [ In between Judging Round 2 ]", icon: Code2, type: "coding" },
+      { time: "6:00 PM - 8:00 PM", event: "Dinner", icon: Utensils, type: "break" },
+      { time: "8:00 PM - 11:00 PM", event: "Networking & Jamming Session", icon: Music, type: "networking" },
+      { time: "11:00 PM - 7:00 AM", event: "Coding", icon: Code2, type: "coding" },
     ],
     3: [
-      { time: "7:00 AM - 8:00 AM", event: "Project & Code Submission", icon: "📤", type: "submission" },
-      { time: "8:00 AM - 9:00 AM", event: "Breakfast", icon: "☕", type: "break" },
-      { time: "9:00 AM - 11:00 AM", event: "Judging Round 3", icon: "⚖️", type: "judging" },
-      { time: "11:30 AM - 1:00 PM", event: "Lunch", icon: "🍽️", type: "break" },
-      { time: "1:00 PM - 3:00 PM", event: "Final Evaluation", icon: "🏆", type: "ceremony" },
-      { time: "3:30 PM - 5:00 PM", event: "Closing Ceremony", icon: "🎉", type: "ceremony" },
-      { time: "5:00 PM - 5:30 PM", event: "Certificate Distribution", icon: "📜", type: "certificate" },
-      { time: "6:00 PM Onwards", event: "Check Out", icon: "👋", type: "end" },
+      { time: "7:00 AM - 8:00 AM", event: "Project & Code Submission", icon: Upload, type: "submission" },
+      { time: "8:00 AM - 9:00 AM", event: "Breakfast", icon: Coffee, type: "break" },
+      { time: "9:00 AM - 11:00 AM", event: "Judging Round 3", icon: Scale, type: "judging" },
+      { time: "11:30 AM - 1:00 PM", event: "Lunch", icon: UtensilsCrossed, type: "break" },
+      { time: "1:00 PM - 3:00 PM", event: "Final Evaluation", icon: Trophy, type: "ceremony" },
+      { time: "3:30 PM - 5:00 PM", event: "Closing Ceremony", icon: PartyPopper, type: "ceremony" },
+      { time: "5:00 PM - 5:30 PM", event: "Certificate Distribution", icon: ScrollText, type: "certificate" },
+      { time: "6:00 PM Onwards", event: "Check Out", icon: LogOut, type: "end" },
     ],
   };
 
@@ -179,7 +198,7 @@ const Schedule = () => {
         .timeline-node {
           position: absolute;
           left: 50%;
-          transform: translate(-50%, 0); /* ❗ only X-axis */
+          transform: translate(-50%, 0); /* only X-axis */
           width: 60px;
           height: 60px;
           border-radius: 50%;
@@ -305,13 +324,15 @@ const Schedule = () => {
         </div>
 
         <div className="timeline">
-          {scheduleData[activeDay].map((item, index) => (
+          {scheduleData[activeDay].map((item, index) => {
+            const Icon = item.icon;
+            return (
             <div key={index} className="timeline-item">
               <div
                 className="timeline-node"
                 style={{ borderColor: getEventColor(item.type) }}
               >
-                {item.icon}
+                <Icon size={26} color={getEventColor(item.type)} />
               </div>
 
               <div className="timeline-card">
@@ -319,7 +340,8 @@ const Schedule = () => {
                 <div className="timeline-title">{item.event}</div>
               </div>
             </div>
-          ))}
+            );
+          })}
         </div>
       </div>
     </section>

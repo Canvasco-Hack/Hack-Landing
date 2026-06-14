@@ -222,7 +222,6 @@ const Gallery = () => {
     }
   };
 
-  /* ✅ FIX — THIS WAS MISSING */
   const current = galleryData[selectedYear];
   const days: Day[] = [1, 2, 3];
   const memories = current.memories;

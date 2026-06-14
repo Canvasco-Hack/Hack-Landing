@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { Search, SearchX } from "lucide-react";
 import SectionHeader from "./SectionHeader";
 
 const FAQs = () => {
@@ -399,7 +400,7 @@ const FAQs = () => {
         />
 
         <div className="search-wrapper">
-          <span className="search-icon">🔍</span>
+          <Search className="search-icon" size={20} />
           <input
             type="text"
             className="search-input"
@@ -456,7 +457,7 @@ const FAQs = () => {
             ))
           ) : (
             <div className="no-results">
-              <div className="no-results-icon">🔍</div>
+              <div className="no-results-icon"><SearchX size={56} /></div>
               <h3 className="no-results-title">No results found</h3>
               <p className="no-results-text">
                 Try adjusting your search or browse all questions above

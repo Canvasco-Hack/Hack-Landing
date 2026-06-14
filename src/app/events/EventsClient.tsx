@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Image from "next/image";
+import { ArrowLeft, ChevronLeft, ChevronRight, X, Calendar, Check } from "lucide-react";
 import SectionHeader from "@/components/SectionHeader";
 import { events } from "@/lib/data/events";
 import type { EventItem } from "@/types/content";
@@ -76,9 +77,9 @@ export default function EventsClient() {
                             setSelectedEvent(null);
                             setCurrentImage(0);
                         }}
-                        className="mb-10 text-orange-400 hover:text-orange-500"
+                        className="mb-10 text-orange-400 hover:text-orange-500 inline-flex items-center gap-2"
                     >
-                        ← Back to Events
+                        <ArrowLeft size={18} /> Back to Events
                     </button>
 
                     <div className="grid lg:grid-cols-2 gap-16 items-start">
@@ -101,8 +102,9 @@ export default function EventsClient() {
                                     );
                                 }}
                                 className="absolute left-4 top-1/2 -translate-y-1/2 bg-black/60 hover:bg-orange-500 w-10 h-10 rounded-full flex items-center justify-center text-white z-20"
+                                aria-label="Previous image"
                             >
-                                ‹
+                                <ChevronLeft size={22} />
                             </button>
 
                             <button
@@ -113,15 +115,18 @@ export default function EventsClient() {
                                     );
                                 }}
                                 className="absolute right-4 top-1/2 -translate-y-1/2 bg-black/60 hover:bg-orange-500 w-10 h-10 rounded-full flex items-center justify-center text-white z-20"
+                                aria-label="Next image"
                             >
-                                ›
+                                <ChevronRight size={22} />
                             </button>
                         </div>
 
                         {/* CONTENT */}
                         <div>
                             <h1 className="text-5xl font-bold mb-4">{selectedEvent.title}</h1>
-                            <p className="text-orange-400 mb-6">📅 {selectedEvent.date}</p>
+                            <p className="text-orange-400 mb-6 inline-flex items-center gap-2">
+                                <Calendar size={16} /> {selectedEvent.date}
+                            </p>
                             <p className="text-gray-400 leading-relaxed mb-10">
                                 {selectedEvent.fullDescription}
                             </p>
@@ -139,8 +144,8 @@ export default function EventsClient() {
                                 </h3>
                                 <ul className="space-y-3 text-gray-300">
                                     {selectedEvent.benefits.map((item, i) => (
-                                        <li key={i} className="flex gap-3">
-                                            <span className="text-orange-500">✔</span>
+                                        <li key={i} className="flex items-center gap-3">
+                                            <Check size={18} className="text-orange-500 shrink-0" />
                                             {item}
                                         </li>
                                     ))}
@@ -185,9 +190,10 @@ export default function EventsClient() {
                             />
                             <button
                                 onClick={() => setPreviewImage(null)}
-                                className="absolute top-4 right-4 text-white text-4xl font-bold hover:text-orange-500"
+                                className="absolute top-4 right-4 text-white hover:text-orange-500"
+                                aria-label="Close preview"
                             >
-                                ✕
+                                <X size={36} />
                             </button>
                         </div>
                     </div>
