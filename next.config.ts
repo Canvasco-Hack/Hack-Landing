@@ -6,8 +6,8 @@ import type { NextConfig } from "next";
  * `script-src`/`style-src` include 'unsafe-inline' as documented tech debt: the
  * UI relies heavily on inline `style={{}}` attributes and `<style>` blocks (and
  * Next's hydration uses inline scripts). The migration path is a per-request
- * nonce via `proxy.ts` once the per-component styles move to design tokens
- * (see docs/plan.md Phase 4). Everything else is locked down.
+ * nonce via `proxy.ts` once the per-component styles move to design tokens.
+ * Everything else is locked down.
  */
 const csp = [
   "default-src 'self'",
