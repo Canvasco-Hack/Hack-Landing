@@ -134,7 +134,7 @@ const FAQs = () => {
           border-radius: 50px;
           color: #ffffff;
           font-size: 1rem;
-          font-family: 'Poppins', sans-serif;
+          font-family: var(--font-sans), sans-serif;
           transition: all 0.3s ease;
           backdrop-filter: blur(10px);
         }
@@ -246,7 +246,7 @@ const FAQs = () => {
         }
 
         .faq-title {
-          font-family: 'Poppins', sans-serif;
+          font-family: var(--font-sans), sans-serif;
           font-size: 1.1rem;
           font-weight: 600;
           color: #ffffff;
@@ -300,7 +300,7 @@ const FAQs = () => {
         }
 
         .faq-text {
-          font-family: 'Poppins', sans-serif;
+          font-family: var(--font-sans), sans-serif;
           font-size: 1rem;
           line-height: 1.8;
           color: rgba(255, 255, 255, 0.7);

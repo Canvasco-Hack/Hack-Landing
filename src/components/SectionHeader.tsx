@@ -45,7 +45,7 @@ const SectionHeader: React.FC<SectionHeaderProps> = ({
         }
 
         .common-title {
-          font-family: 'Poppins', sans-serif;
+          font-family: var(--font-sans), sans-serif;
           font-size: 3.5rem;
           font-weight: 900;
           letter-spacing: -1.5px;

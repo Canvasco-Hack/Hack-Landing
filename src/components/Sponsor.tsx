@@ -89,7 +89,7 @@ const SponsorUs: React.FC = () => {
           position: relative;
           overflow: hidden;
           padding: 4rem 0;
-          font-family: 'Poppins', sans-serif;
+          font-family: var(--font-sans), sans-serif;
           min-height: 100vh;
         }
 

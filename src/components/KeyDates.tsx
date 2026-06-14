@@ -72,7 +72,6 @@ const DateCards = () => {
   return (
     <>
       <style>{`
-        @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap");
 
         .dates-section {
           padding: 80px 1rem;
@@ -112,7 +111,7 @@ const DateCards = () => {
           background: rgba(231, 88, 41, 0.1);
           border: 1px solid rgba(231, 88, 41, 0.3);
           border-radius: 50px;
-          font-family: 'Poppins', sans-serif;
+          font-family: var(--font-sans), sans-serif;
           font-size: 0.85rem;
           font-weight: 600;
           letter-spacing: 2px;
@@ -122,7 +121,7 @@ const DateCards = () => {
         }
 
         .dates-title {
-          font-family: 'Poppins', sans-serif;
+          font-family: var(--font-sans), sans-serif;
           font-size: 3.5rem;
           font-weight: 800;
           color: #FFFFFF;
@@ -137,7 +136,7 @@ const DateCards = () => {
         }
 
         .dates-subtitle {
-          font-family: 'Poppins', sans-serif;
+          font-family: var(--font-sans), sans-serif;
           font-size: 1.1rem;
           color: rgba(255, 255, 255, 0.6);
           max-width: 600px;
@@ -233,7 +232,7 @@ const DateCards = () => {
         .date-display {
           position: relative;
           z-index: 1;
-          font-family: 'Poppins', sans-serif;
+          font-family: var(--font-sans), sans-serif;
         }
 
         .date-month {
@@ -254,7 +253,7 @@ const DateCards = () => {
         }
 
         .card-title {
-          font-family: 'Poppins', sans-serif;
+          font-family: var(--font-sans), sans-serif;
           font-size: 1.4rem;
           font-weight: 700;
           color: #FFFFFF;
@@ -263,7 +262,7 @@ const DateCards = () => {
         }
 
         .card-desc {
-          font-family: 'Poppins', sans-serif;
+          font-family: var(--font-sans), sans-serif;
           font-size: 0.95rem;
           color: rgba(255, 255, 255, 0.5);
           line-height: 1.6;

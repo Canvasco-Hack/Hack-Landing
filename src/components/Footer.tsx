@@ -92,7 +92,7 @@ const Footer = () => {
         }
 
         .footer-section h3 {
-          font-family: 'Poppins', sans-serif;
+          font-family: var(--font-sans), sans-serif;
           font-size: 1.5rem;
           font-weight: 700;
           margin-bottom: 1rem;
@@ -103,7 +103,7 @@ const Footer = () => {
         }
 
         .footer-section h4 {
-          font-family: 'Poppins', sans-serif;
+          font-family: var(--font-sans), sans-serif;
           font-size: 1.1rem;
           font-weight: 600;
           color: #FFD47C;

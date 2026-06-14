@@ -38,7 +38,7 @@ const Special = () => {
         .timeline-section {
           background: #0F0F0F;
           padding: 3rem 1rem 5rem;
-          font-family: 'Poppins', sans-serif;
+          font-family: var(--font-sans), sans-serif;
         }
 
         .container {

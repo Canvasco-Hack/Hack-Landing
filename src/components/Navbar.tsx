@@ -19,7 +19,7 @@ const navLinks = [
 const Navbar = () => {
   const pathname = usePathname();
   const [isScrolled, setIsScrolled] = useState(false);
-  const [activeSection, setActiveSection] = useState("hero");
+  const [activeSection, setActiveSection] = useState("home");
   const [isMobileOpen, setIsMobileOpen] = useState(false);
 
   useEffect(() => {
@@ -28,7 +28,7 @@ const Navbar = () => {
     const onScroll = () => {
       setIsScrolled(window.scrollY > 50);
 
-      let current = "hero";
+      let current = "home";
 
       navLinks.forEach((link) => {
         if (link.type !== "scroll") return;
@@ -139,7 +139,7 @@ const Navbar = () => {
           border: none;
           cursor: pointer;
           color: rgba(255,255,255,0.7);
-          font-family: Poppins, sans-serif;
+          font-family: var(--font-sans), sans-serif;
           font-weight: 600;
           font-size: 0.95rem;
           position: relative;
@@ -224,7 +224,7 @@ const Navbar = () => {
 
       <nav className={`navbar ${isScrolled ? "scrolled" : ""}`}>
         <div className="navbar-container">
-          <div className="logo" onClick={() => scrollTo("hero")}>
+          <div className="logo" onClick={() => scrollTo("home")}>
             <Image
               src="/images/HO 4.0 Logo.svg"
               alt="HackOverflow Logo"

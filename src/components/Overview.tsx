@@ -10,7 +10,6 @@ const HackathonOverview = () => {
   return (
     <>
       <style>{`
-        @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;700;800&display=swap");
 
         :root {
           --brand-gradient: linear-gradient(90deg, #FCB216 0%, #E85D24 35%, #D91B57 70%, #63205F 100%);
@@ -59,7 +58,7 @@ const HackathonOverview = () => {
         }
 
         .about-subtitle {
-          font-family: 'Poppins', sans-serif;
+          font-family: var(--font-sans), sans-serif;
           font-size: 1.2rem;
           font-weight: 600;
           letter-spacing: 4px;
@@ -69,7 +68,7 @@ const HackathonOverview = () => {
         }
 
         .about-title {
-          font-family: 'Poppins', sans-serif;
+          font-family: var(--font-sans), sans-serif;
           font-size: 4rem;
           font-weight: 800;
           line-height: 1.1;
@@ -114,7 +113,7 @@ const HackathonOverview = () => {
         }
 
         .about-text {
-          font-family: 'Poppins', sans-serif;
+          font-family: var(--font-sans), sans-serif;
           font-size: 1.1rem;
           color: var(--text-gray);
           line-height: 1.8;

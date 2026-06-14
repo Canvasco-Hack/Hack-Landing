@@ -121,7 +121,7 @@ const Statistics = () => {
         .stats-section {
           background:#0f0f0f;
           padding:4rem 0;
-          font-family:Poppins,sans-serif;
+          font-family: var(--font-sans), sans-serif;
         }
 
         .stats-container {

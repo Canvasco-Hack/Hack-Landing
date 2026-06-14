@@ -234,7 +234,7 @@ const Gallery = () => {
         .gallery-section {
           background: #0F0F0F;
           padding: 4rem 0;
-          font-family: 'Poppins', sans-serif;
+          font-family: var(--font-sans), sans-serif;
         }
 
         .gallery-container {

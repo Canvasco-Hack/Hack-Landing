@@ -97,7 +97,7 @@ const About = () => {
         }
 
         .about-title {
-          font-family: 'Poppins', sans-serif;
+          font-family: var(--font-sans), sans-serif;
           font-size: 3rem;
           font-weight: 700;
           color: #ffffff;
@@ -122,7 +122,7 @@ const About = () => {
         }
 
         .about-description {
-          font-family: 'Poppins', sans-serif;
+          font-family: var(--font-sans), sans-serif;
           font-size: 1.1rem;
           line-height: 1.8;
           color: rgba(255, 255, 255, 0.8);
