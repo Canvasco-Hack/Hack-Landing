@@ -1,24 +1,57 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { blogs } from "../data";
 import { notFound } from "next/navigation";
+import { blogs } from "@/lib/data/blogs";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { buildMeta, articleLd, breadcrumbLd } from "@/lib/seo";
 
 export function generateStaticParams() {
-    return blogs.map((blog) => ({
-        slug: blog.slug,
-    }));
+    return blogs.map((blog) => ({ slug: blog.slug }));
 }
 
-export default async function BlogPost(props: { params: Promise<{ slug: string }> | { slug: string } }) {
-    const params = await Promise.resolve(props.params);
-    const blog = blogs.find((b) => b.slug === params.slug);
+export async function generateMetadata(
+    props: { params: Promise<{ slug: string }> },
+): Promise<Metadata> {
+    const { slug } = await props.params;
+    const blog = blogs.find((b) => b.slug === slug);
+    if (!blog) return buildMeta({ title: "Blog", path: "/blogs" });
+    return buildMeta({
+        title: blog.title,
+        description: blog.excerpt,
+        path: `/blogs/${blog.slug}`,
+    });
+}
+
+export default async function BlogPost(props: { params: Promise<{ slug: string }> }) {
+    const { slug } = await props.params;
+    const blog = blogs.find((b) => b.slug === slug);
 
     if (!blog) {
         notFound();
     }
 
+    const path = `/blogs/${blog.slug}`;
+
     return (
         <main className="min-h-screen bg-black text-white px-6 py-32 relative">
+            <JsonLd
+                data={articleLd({
+                    title: blog.title,
+                    description: blog.excerpt,
+                    author: blog.author,
+                    datePublished: blog.date,
+                    path,
+                    image: blog.image,
+                })}
+            />
+            <JsonLd
+                data={breadcrumbLd([
+                    { name: "Home", path: "/" },
+                    { name: "Blogs", path: "/blogs" },
+                    { name: blog.title, path },
+                ])}
+            />
             <div className="max-w-4xl mx-auto">
                 <Link
                     href="/blogs"

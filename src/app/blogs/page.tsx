@@ -1,7 +1,15 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import SectionHeader from "@/components/SectionHeader";
 import Link from "next/link";
-import { blogs } from "./data";
+import { blogs } from "@/lib/data/blogs";
+import { buildMeta } from "@/lib/seo";
+
+export const metadata: Metadata = buildMeta({
+  title: "Blogs",
+  description: "Insights and advice from world-class education experts and our partners.",
+  path: "/blogs",
+});
 
 export default function Blogs() {
     return (
