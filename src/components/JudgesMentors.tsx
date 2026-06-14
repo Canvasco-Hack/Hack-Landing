@@ -49,14 +49,6 @@ export default function JudgesMentors() {
       image: '/images/judges&Mentor/Judges2.png',
       socials: { linkedin: 'https://www.linkedin.com/in/anandmehta' }
     },
-    // {
-    //     id: 3,
-    //     name: 'VIVEK YADAV',
-    //     role: 'Judge',
-    //     description: 'Google Developer Expert (Flutter and Dart)',
-    //     image: '/images/judges&Mentor/judges3.png',
-    //     socials: { linkedin: 'https://www.linkedin.com/in/viveky' }
-    // },
     {
       id: 3,
       name: 'NIKITA GANDHI',
