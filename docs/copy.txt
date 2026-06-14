@@ -1,0 +1,528 @@
+==============================================================================
+HACKOVERFLOW 4.0 - FULL SITE CONTENT (COPY)
+==============================================================================
+Complete textual content of the event website, extracted from the source so it
+can be reviewed and edited in one place. Each block notes the file it comes from.
+
+Event one-liner: HackOverflow 4.0 - a 3-day national-level hackathon by the
+Department of Computer Engineering, Pillai HOC College of Engineering and
+Technology (PHCET), Rasayani, Raigad, Maharashtra.
+Dates: 11-13 March 2026 (offline). Live site: https://hackoverflow4.tech/
+Contact: hackoverflow@mes.ac.in
+
+==============================================================================
+0. GLOBAL METADATA  [src/app/layout.tsx]
+==============================================================================
+Title: HackOverflow 4.0 | 3-Day Long National Level Hackathon
+
+Description:
+HackOverflow 4.0, a prestigious 3-day long National Level Hackathon proudly
+presented by the Department of Computer Engineering at Pillai HOC College of
+Engineering and Technology. This Hackathon will be conducted from 11th-13th
+March in offline mode with separate winners and prizes/swags. The offline mode
+will take place on the 14-acre PHCET campus, providing participants with Food,
+Accommodation, Placement Opportunity, and Goodies for all participants. Get all
+details related to HackOverflow 4.0 for all the process in our Hackathon's
+Brochure.
+
+Application name: HackOverflow
+Keywords: hackoverflow, hackoverflow 4.0, hack overflow, National Hackathon,
+PHCET, Computer Engineering, Innovate, Code, Transform, Schedule, Themes,
+Sponsors, About, Brochure, Hosted by PHCET, Hackathon, Prize Pool,
+Registrations, Teams, Companies, SDGs (all 17), Sponsorship, Platinum/Gold/
+General Sponsor, FAQ, Team Size, Hackathon Duration, Perks for Participants,
+Transport Facilities, Accommodation, Offline Track Registration, Pillai HOC
+College of Engineering and Technology, Innovation, Learning Environment, Campus
+Amenities, Faculty, TomTom, Glimpses, Follow us, (c) 2024 HackOverflow 4.0
+
+==============================================================================
+1. NAVBAR  [src/components/Navbar.tsx]
+==============================================================================
+Links: Home, Gallery, Statistics, Schedule, Sponsors, Team, Events, Blogs
+Button: Brochure (downloads HackOverflow Brochure.pdf)
+
+==============================================================================
+2. HERO  [src/components/Hero.tsx]
+==============================================================================
+Badge: National Level Hackathon
+Title: HackOverflow
+Version: 4.0
+Tagline: A 36 hour sprint of innovation, code, and collaboration.
+Primary CTA: Register Now  -> Unstop registration page
+Secondary CTA: Explore Event  -> #gallery
+
+==============================================================================
+3. DATES STRIP / "SPECIAL"  [src/components/Special.tsx]
+==============================================================================
+Badge: Journey Ahead | Title: HackOverflow Dates
+Subtitle: The final countdown to three days of innovation, energy, and impact
+
+  MARCH 11 - Kickoff & Hacking
+  MARCH 12 - Mid-Evaluation
+  MARCH 13 - Grand Finale
+
+==============================================================================
+4. OVERVIEW - "WHAT IS HACKOVERFLOW"  [src/components/Overview.tsx]
+==============================================================================
+Subtitle: THE PREMIER HACKATHON
+Title: WHAT IS HACKOVERFLOW
+
+Body:
+HackOverflow 4.0 is a 3 days national-level hackathon that brings together the
+most creative minds in technology.
+We don't just write code; we build the future. Whether you are a master of
+AI/ML, a Blockchain wizard, or a Web3 enthusiast, this is your platform to
+innovate.
+
+Stats: 36h Non-Stop | Rs.100000+ Prize Pool | 250+ Hackers
+
+==============================================================================
+5. GALLERY (PAST EDITIONS)  [src/components/Gallery.tsx]
+==============================================================================
+Badge: Journey Through Time | Title: HackOverflow Memories
+Subtitle: Relive the moments that defined innovation
+
+HackOverflow 1.0 (2023) - Theme: "The Beginning" - 200+ participants, 45+ projects, 36 hours
+  Day 1 Morning   - Opening Ceremony - The journey begins with 250+ passionate minds
+  Day 1 Evening   - Coding Begins - Ideas turn into code, one line at a time
+  Day 2 Afternoon - Judging & Mentoring - Where experience shapes innovation
+  Day 2 Night     - Networking Night - Breaking the code and the routine
+  Day 3 Morning   - Pitch Perfect - Months of effort, minutes to impress
+  Day 3 Afternoon - Victory - Celebrating the innovators and winners
+
+HackOverflow 2.0 (2024) - Theme: "Level Up" - 250+ participants, 60+ projects, 36 hours
+  Day 1 Morning   - Grand Welcome - A new journey begins with bold ideas and open minds
+  Day 1 Evening   - Hackathon Starts - The grind begins, creativity meets execution
+  Day 2 Afternoon - Judging & Mentoring - Connections that last a lifetime
+  Day 2 Night     - Jamming Night - Because innovation needs a little fun too
+  Day 3 Morning   - Final Pitch - Turning hard work into a powerful story
+  Day 3 Afternoon - Champions Rise - New legends are born
+
+HackOverflow 3.0 (2025) - Theme: "Future Forward" - 250+ participants, 62+ projects, 36 hours
+  Day 1 Morning   - Inauguration Ceremony - Where innovators gather and possibilities take shape
+  Day 1 Evening   - Coding sprint - Insights from tech giants
+  Day 2 Afternoon - Networking & Judging - Ideas that change the world
+  Day 2 Night     - Night of fun - Not just coding but also fun
+  Day 3 Morning   - Grand Finale - The best minds evaluate brilliance
+  Day 3 Afternoon - Winner Announcement - A celebration of innovation and spirit
+
+==============================================================================
+6. STATISTICS (BY THE NUMBERS)  [src/components/Statistics.tsx]
+==============================================================================
+Badge: By The Numbers | Title: HackOverflow Statistics
+Subtitle: Celebrating our milestones and community growth through the years
+
+HackOverflow 1.0
+  Overview: 200+ participants | 1000+ registrations | 36 hours | 10 states
+  Project categories: Web Dev 35% | AI/ML 25% | Blockchain 15% | IoT 15% | Other 10%
+  Key achievements: Winning Teams 3 | Ideas Pitched 50+ | Completion Rate 92% | Satisfaction 4.8/5
+  Impact: 18+ Mentors | 45+ Colleges | 24 hrs Avg Coding | 12+ Deployments
+
+HackOverflow 2.0
+  Overview: 200+ participants | 1000+ registrations | 36 hours | 12 states
+  Project categories: Web Dev 30% | AI/ML 30% | Blockchain 15% | IoT 15% | Other 10%
+  Key achievements: Winning Teams 3 | Ideas Pitched 50+ | Completion Rate 95% | Satisfaction 4.9/5
+  Impact: 5+ Mentors, Judges and Guest | 50+ Colleges | 30 hrs Avg Coding | 18+ Deployments
+
+HackOverflow 3.0
+  Overview: 250+ participants | 1200+ registrations | 36 hours | 15 states
+  Project categories: Web Dev 28% | AI/ML 35% | Blockchain 12% | IoT 15% | Other 10%
+  Key achievements: Winning Teams 3 | Ideas Pitched 60+ | Completion Rate 97% | Satisfaction 5.0/5
+  Impact: 7+ Mentors, Judges and Guest | 55+ Colleges | 36 hrs Avg Coding | 25+ Deployments
+
+==============================================================================
+7. SCHEDULE (3-DAY EVENT)  [src/components/Schedule.tsx]
+==============================================================================
+Badge: 3-Day Event | Title: Event Schedule
+Subtitle: A 36-hour journey of innovation, collaboration, and creation
+
+DAY 1
+  11:00 AM            - Check In
+  12:00 PM - 1:00 PM  - Lunch
+  1:00 PM - 2:00 PM   - Banner Reveal
+  2:00 PM - 4:00 PM   - Orientation & Opening Ceremony
+  4:00 PM - 5:00 PM   - Lab Allotment
+  5:00 PM - 8:00 PM   - Hackathon Begins
+  8:00 PM - 9:00 PM   - Dinner
+  9:00 PM Onwards     - Coding
+
+DAY 2
+  8:00 AM - 9:00 AM   - Breakfast
+  9:00 AM - 1:00 PM   - Coding [ In between Judging Round 1 ]
+  1:00 PM - 2:00 PM   - Lunch
+  2:00 PM - 6:00 PM   - Coding [ In between Judging Round 2 ]
+  6:00 PM - 8:00 PM   - Dinner
+  8:00 PM - 11:00 PM  - Networking & Jamming Session
+  11:00 PM - 7:00 AM  - Coding
+
+DAY 3
+  7:00 AM - 8:00 AM   - Project & Code Submission
+  8:00 AM - 9:00 AM   - Breakfast
+  9:00 AM - 11:00 AM  - Judging Round 3
+  11:30 AM - 1:00 PM  - Lunch
+  1:00 PM - 3:00 PM   - Final Evaluation
+  3:30 PM - 5:00 PM   - Closing Ceremony
+  5:00 PM - 5:30 PM   - Certificate Distribution
+  6:00 PM Onwards     - Check Out
+
+==============================================================================
+8. JUDGES & MENTORS  [src/components/JudgesMentors.tsx]
+==============================================================================
+Badge: Experts | Title: Judges & Mentors
+
+JUDGES
+  Prasad Sawant - Former Co-Founder, Letsupgrade; Lead AI Mumbai
+  Anand Mehta   - Senior Specialist Finops, NASDAQ; AWS Community Builder
+  Nikita Gandhi - Technical Program Manager, Google
+
+MENTORS
+  Vinayak Sawant - Technical Head Of HackOverflow 3.0
+  Vedansh Goyal  - TECHhelp4U Community Founder
+  Swapnil Chavan - CSI Developer Head
+  Nirav Thakur   - Freelancer
+
+==============================================================================
+9. KEY DATES (MARK YOUR CALENDAR)  [src/components/KeyDates.tsx]
+==============================================================================
+Badge: Important Dates | Title: Mark Your Calendar
+Subtitle: Don't miss these crucial milestones on your journey to innovation
+
+  Dec 25, 2025   - Registration Start - Portal opens for all participants
+  Jan 31, 2026   - Registration Ends  - Last day to submit your team details
+  March 11, 2026 - Hackathon Start    - Opening Ceremony & Coding Begins
+  March 13, 2026 - Hackathon End      - Submission Deadline & Valedictory
+
+==============================================================================
+10. THEME  [src/components/Theme.tsx]
+==============================================================================
+Title: HackOverflow Theme
+Subtitle: The moment you've been waiting for.
+Placeholder text (shows ~3s): THEME REVEALING ...
+Then auto-plays video: /images/Theme/citywebsite0000-0180-1.mp4
+
+==============================================================================
+11. SPONSORS / "WANT TO SPONSOR US?"  [src/components/Sponsor.tsx]
+==============================================================================
+Badge: Partnership Opportunity | Title: Want to Sponsor Us?
+Subtitle: Reach hundreds of students and innovators by partnering with HackOverflow 4.0.
+CTAs: Download Brochure (sponsorBrochure.pdf) | Email Us (hackoverflow@mes.ac.in)
+
+Stats: 500+ Participants | 85+ Projects | 36 Hours | 35+ Colleges
+
+Why Partner With Us? (benefits)
+  Brand Visibility   - Get your brand in front of 500+ innovators.
+  Talent Pipeline    - Connect with top engineering talent.
+  Marketing Reach    - Wide exposure across campuses & socials.
+  Innovation Access  - Early access to breakthrough ideas.
+  Community Impact   - Support the next generation of builders.
+  Thought Leadership - Position your brand as a tech leader.
+
+OUR SPONSORS (current, with tier label)
+  AECC Global             - Platinum Sponsor
+  OSEN                    - Gold Sponsor
+  Imperial                - General Sponsor
+  IMFS                    - Platinum Sponsor
+  Sumago                  - Platinum Sponsor
+  Studyin                 - Silver Sponsor
+  Upthrust                - Gaming Partner
+  BSides Mumbai           - Merchandise Partner
+  Sakal                   - Media Partner
+  Reva Technologies       - Our Sponsor
+  Tech Help 4 U           - Community Partner
+  A1 Bites                - Food Partner
+  Languify                - Education Partner
+  Golden Oriole Education - General Sponsor
+
+PAST SPONSORS (marquee, linked to their sites)
+  Devfolio, Polygon, IMFS, AM Study Abroad, Aptech, BSides Mumbai, Bobble,
+  Blue Star, Parnika, QuillBot, Unlox, TVS Motor, Replit, Solana
+
+==============================================================================
+12. ORGANIZING TEAM  [src/components/Teams.tsx]
+==============================================================================
+Badge: Our Team | Title: Meet Our Workforce
+Subtitle: Innovators, dreamers, and builders creating the future
+
+PRINCIPAL
+  Dr. Jagdish W. Bakal - Principal - Principal of MES's Pillai College of
+  Engineering, providing visionary leadership and unwavering support to
+  HackOverflow.
+
+FACULTY COORDINATORS
+  Prof. Rutvij Mane     - Faculty Coordinator - Academic mentor and technical advisor
+  Dr. Rajashree Gadhave - Head of Computer Department - Guiding HackOverflow with vision & experience
+  Prof. Pradnya Patil   - Faculty Coordinator - Driving innovation and student collaboration
+
+LEADS
+  Darin Peringalloor - HackOverflow 4.0 Lead - Driving strategic vision and unified team execution
+  Sampriti Dogra     - HackOverflow 4.0 Lead - Aligning diverse teams toward a singular, high-impact goal
+
+HEADS
+  Parth Bhoir        - Event Head          - Managing logistics and event-day workflow
+  Chetan Jadhav      - Technical Head       - Building digital platforms and stage tech
+  Rohan Gharat       - Media Head           - Capturing moments and managing social presence
+  Aayush Gunjal      - Management Head      - Coordinating participants, judges, and mentors
+  Aarya Karpe        - Graphics Head        - Crafting visual identity and promotional assets
+  Ashutosh Chavan    - Finance Head         - Managing funds to keep the hackathon running smoothly
+  Midhun Mohandas    - PR/BD Head           - Building communities and outreach
+  Richa Shringarpure - Documentation Head   - Handling permissions, letters, and official records
+  Vedanti Patil      - Decor Head           - Designing aesthetics and immersive event environments
+  Sharayu Patil      - Decor Head           - Visualizing themes and crafting immersive decor
+  Chetan Jadhav      - Publicity Head       - Driving reach and maximizing participation
+  Aayush Gunjal      - Publicity Head       - Expanding reach and driving high impact registrations
+  Saksham Tiwari     - Outreach Head        - Doing Outreach and PR for the event
+  Advait Patil       - Motion Graphics Head - Creating engaging motion graphics and visual content
+
+==============================================================================
+13. FAQ  [src/components/FAQ.tsx]
+==============================================================================
+Badge: Got Questions? | Title: Frequently asked Questions
+Subtitle: Find answers to common questions about HackOverflow
+Categories: All, General, Registration, Team, Event, Perks, Travel,
+Accommodation, Food, Rules, Support, Networking, Submission
+
+Q [General]: Can I participate if I'm a beginner?
+A: Absolutely! HackOverflow welcomes participants of all skill levels. Whether
+   you're a beginner or an experienced developer, you'll find opportunities to
+   learn, collaborate, and create amazing projects.
+
+Q [Registration]: How to register for the offline track?
+A: To register for the offline track, you can either fill the provided Google
+   form or contact the support team for offline registration assistance.
+
+Q [Team]: What is the maximum number of members allowed in a team?
+A: Teams must have a minimum of 3 members and a maximum of 4 members.
+
+Q [Event]: How long is the hackathon going to last?
+A: The hackathon will be a 36-hour long event, giving you plenty of time to
+   ideate, develop, and polish your project.
+
+Q [Perks]: What are the perks every participant is going to get?
+A: All participants will receive official HackOverflow swags and goodies
+   including t-shirts, stickers, and exclusive merchandise.
+
+Q [Travel]: What is the transport facility for out-of-state students?
+A: For out-of-state students, bus facilities will be provided from Pillai's
+   Panvel campus. Additionally, pickups from Panvel Railway station, nearby
+   stations, and the airport will be facilitated.
+
+Q [Accommodation]: What are the arrangements for accommodation?
+A: Accommodation arrangements are made within the college campus itself. All
+   participant needs will be taken care of throughout the event.
+
+Q [Food]: What food arrangements are in place for the hackathon?
+A: All meals including breakfast, lunch, snacks, and dinner will be conveniently
+   provided on the campus premises throughout the 36-hour event.
+
+Q [Rules]: Is there a code of conduct for participants?
+A: Yes, a comprehensive code of conduct will be provided to all participants
+   during the check-in process to ensure a safe and inclusive environment.
+
+Q [Support]: Will there be any mentorship sessions?
+A: Yes! Technical experts and industry professionals will be available to guide
+   you throughout the hackathon.
+
+Q [Networking]: Will there be any networking opportunities during the event?
+A: Absolutely! The organizing committee will conduct dedicated networking
+   sessions during the hackathon to help you connect with fellow participants,
+   mentors, and industry professionals.
+
+Q [Submission]: Can I submit multiple projects as part of the same registration?
+A: No, each team is allowed to submit only one project for the hackathon.
+
+==============================================================================
+14. ABOUT (CAMPUS)  [src/components/About.tsx]
+==============================================================================
+Badge: About Us
+Title: Pillai HOC College of Engineering & Technology
+Body:
+A premier institution fostering innovation and excellence in engineering
+education. Our state-of-the-art campus provides students with world-class
+facilities, experienced faculty, and an environment that nurtures creativity,
+critical thinking, and technological advancement.
+
+Features:
+  14-Acre Campus - Sprawling green campus
+  Advanced Labs  - State-of-the-art facilities
+  Expert Faculty - Industry professionals
+  Rich Library   - Vast knowledge resources
+
+Map section title: Visit Our Campus
+Map overlay: PHCET Campus - Rasayani, Raigad, Maharashtra, India
+Button: Open in Maps
+
+==============================================================================
+15. FOOTER  [src/components/Footer.tsx]
+==============================================================================
+Brand: HackOverflow 4.0
+Blurb: HackOverflow 4.0 is a 3-day national level hackathon organized by PHCET.
+       It's a celebration of innovation, collaboration, and technology.
+Socials: Instagram, YouTube, Discord, LinkedIn
+Navigation Links: Gallery, Statistics, Schedule, Theme, Sponsors, FaQs, About
+Resources: Publicity Brochure, Sponsorship Brochure, Code of Conduct
+Venue: Pillai HOC College of Engineering and Technology, Rasayani, Maharashtra - 410207
+Contact email: hackoverflow@mes.ac.in
+Bottom: Copyright (c) 2026 HackOverflow 4.0 | All rights reserved.
+
+==============================================================================
+16. EVENTS PAGE  [src/app/Events/page.tsx]
+==============================================================================
+Badge: Journey Ahead | Title: Our Events
+Subtitle: Workshops, gaming, and cultural events leading up to HackOverflow 4.0.
+(All events currently: REGISTRATION CLOSED.)
+
+EVENT - Blender Basics - Workshop
+  Date: 23rd February, 2026 | Type: Motion Graphics | Difficulty: Beginner
+  Duration: 3 Hours | Location: Engineering Reception, Pillai HOC Campus | Participants: 90
+  Short: Learn the fundamentals of 3D animation and design using Blender.
+  Full: Blender Basics is a hands-on workshop designed to introduce participants
+        to 3D modeling, animation, and rendering.
+  What you'll learn: 3D modeling basics | Animation fundamentals | Rendering techniques | Creative expression
+
+EVENT - AECC Study Abroad Session
+  Date: 25 February, 2026 | Type: Educational | Difficulty: Beginner
+  Duration: 3 Hours | Location: Seminar Hall | Participants: 200
+  Short: Guidance on studying abroad - universities, scholarships, and applications.
+  Full: An interactive session by AECC covering study-abroad pathways, university
+        selection, scholarships, and the application process for students planning
+        higher education overseas.
+  What you'll learn: University selection guidance | Scholarship & funding insights | Application & visa basics
+
+EVENT - Free Fire
+  Date: 2nd February, 2026 | Type: Gaming | Difficulty: Intermediate
+  Duration: 8 Hours | Location: Engineering Reception | Participants: 120
+  Short: Battle royale competition.
+  Full: Free Fire tournament where players compete in intense matches.
+  What you'll learn: Strategic thinking | Team coordination | Quick decisions
+
+EVENT - Real Cricket
+  Date: 30th January, 2026 | Type: Gaming | Difficulty: Intermediate
+  Duration: 5 Hours | Location: Workshop Area | Participants: 60
+  Short: Mobile cricket gaming tournament.
+  Full: A competitive Real Cricket tournament where players go head-to-head in
+        fast-paced mobile cricket matches.
+  What you'll learn: Strategic gameplay | Quick decision-making | Team spirit
+
+EVENT - BGMI
+  Date: 29th January, 2026 | Type: Gaming | Difficulty: Intermediate
+  Duration: 6 Hours | Location: Lab 1 | Participants: 150
+  Short: Battle royale tournament.
+  Full: Competitive survival gameplay event.
+  What you'll learn: Team communication | Strategic planning
+
+EVENT - Cosplay
+  Date: 2nd February, 2026 | Type: Cultural | Difficulty: Beginner
+  Duration: 3 Hours | Location: Main Auditorium | Participants: 160
+  Short: Creative costume and performance event.
+  Full: Participants dress as their favorite characters and perform on stage
+        showcasing creativity and confidence.
+  What you'll learn: Creativity showcase | Stage confidence | Fun cultural experience
+
+==============================================================================
+17. BLOGS  [src/app/blogs/data.tsx]
+==============================================================================
+Badge: Knowledge Hub | Title: Our Blogs
+Subtitle: Insights and advice from world-class education experts.
+
+--- BLOG 1 ---
+Slug: hackathons-where-future-engineers-begin
+Title: Hackathons: Where Future Engineers Begin Building Their Story
+Category: Global Education | Date: March 13, 2026
+Author: K. P. Singh - Mentor | Educationist | Founder - IMFS
+Excerpt: Why events like HackOverflow 4.0 matter for students planning an MS abroad.
+
+Body:
+At HackOverflow 4.0, hosted by the Department of Computer Engineering at Pillai
+HOC College of Engineering and Technology, the atmosphere in the room felt very
+different from what one normally experiences in a classroom.
+
+Students were gathered in small teams around their laptops. One group debated the
+architecture of their system, while another tested whether their algorithm could
+process data more efficiently. A whiteboard nearby carried layers of diagrams,
+each representing a new attempt to refine an idea.
+
+"The energy in the room was unmistakable. Students were no longer simply studying
+technology. They were using it to build something new."
+
+Events like this are increasingly supported through collaborations between
+institutions. HackOverflow 4.0, for example, benefited from academic engagement
+from Binghamton University (SUNY) and support from IMFS, reflecting a growing
+effort to connect Indian students with the innovation-driven environments that
+are common in global universities.
+
+What Exactly Is a Hackathon?
+A hackathon is an intensive innovation event in which students collaborate to
+develop technological solutions to real-world problems within a limited time
+frame, typically 24 to 48 hours. A typical team might include:
+  - a programmer or backend developer
+  - someone comfortable with data science or AI tools
+  - a student focusing on system architecture
+  - a teammate responsible for interface design
+
+Why Hackathons Matter for Students Planning an MS Abroad
+Students preparing for graduate study often assume that admissions depend mainly
+on academic grades, standardized tests, and recommendation letters. While these
+elements remain important, universities increasingly evaluate applicants through
+a broader perspective. Admissions committees want to see evidence that a student
+has initiative, intellectual curiosity, and the ability to apply knowledge to
+real problems.
+Qualities Universities Value Deeply: Intellectual curiosity beyond coursework |
+Willingness to take initiative | The ability to collaborate with peers |
+Practical engagement with technology.
+
+Two Students, Two Applications
+  Student A: Excellent grades and strong test scores. Transcript is impressive,
+             but reflects mostly classroom achievements.
+  Student B: Similar academic results plus participated in hackathons, built a
+             prototype, and collaborated on real-world problems.
+To an admissions committee, the distinction becomes meaningful.
+
+How Hackathons Strengthen a Profile
+  1. Engagement with real-world problems: Applying theory outside the classroom.
+  2. Tangible outcomes: Prototypes, GitHub repos, and technical presentations.
+  3. Teamwork and communication: Essential for graduate research environments.
+  4. Resilience: Learning to experiment, fail, and iterate.
+
+Preparing for Your First Hackathon
+  1. Technical Foundations - Strengthen your skills in basic coding.
+  2. Small Projects - Experiment with tiny apps or open source.
+
+Footer: Presented by IMFS, India's most trusted study abroad guide since 1997.
+Link: Visit www.imfs.co.in for more insights. (https://www.imfs.co.in)
+
+--- BLOG 2 ---
+Slug: osen-gold-sponsor
+Title: Welcoming OSEN: Gold Sponsor of HackOverflow 4.0
+Category: Sponsors & Partners | Date: March 13, 2026
+Author: HackOverflow Team - Organizing Committee
+Excerpt: Learn more about our Gold Sponsor, OSEN, and check out their presentation.
+
+Body:
+We are thrilled to announce that OSEN has joined us as a Gold Sponsor for
+HackOverflow 4.0! Their support is instrumental in making this hackathon a
+massive success and providing our participants with incredible opportunities to
+build, learn, and grow.
+
+As a Gold Sponsor, OSEN shares our vision of fostering innovation and empowering
+the next generation of engineers and tech enthusiasts. We encourage all
+participants to explore what OSEN has to offer and interact with their
+representatives during the event.
+
+OSEN Presentation
+To learn more about OSEN, their initiatives, and their role in the tech
+ecosystem, we invite you to view their official presentation document provided
+for our hackathon participants.
+Button: Download OSEN Presentation (PDF) -> /docs/osen-ppt.pdf
+
+==============================================================================
+18. KEY LINKS & ASSETS
+==============================================================================
+Registration (Unstop):
+  https://unstop.com/hackathons/hackoverflow-40-pillai-hoc-college-of-engineering-technology-phcet-maharashtra-1613166
+Maps: https://maps.app.goo.gl/ZM6jyMdmwdNiZHxM9
+Email: hackoverflow@mes.ac.in
+Instagram: https://www.instagram.com/hackoverflow.tech/
+YouTube: https://www.youtube.com/@hackoverflow_tech
+Discord: https://discord.gg/6dJRD5jB
+LinkedIn (org): https://www.linkedin.com/company/hack-overflow/
+PDFs (in public/docs/): publicityBrochure.pdf, sponsorBrochure.pdf, coc.pdf, osen-ppt.pdf
